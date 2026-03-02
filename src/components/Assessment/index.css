@@ -1,0 +1,4 @@
+.assessment-container{padding:20px;}
+.option-btn{display:block;margin:10px 0;padding:10px;border:1px solid #ccc;}
+.option-selected{border:2px solid #263868;background:#e2e8f0;}
+.timer{color:red;font-weight:bold;}
